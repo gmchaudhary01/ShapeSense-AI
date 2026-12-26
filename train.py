@@ -13,7 +13,7 @@ from torch import nn
 from dataset import make_loaders, SEED
 from model import ShapeClassifier
 
-ROOT = Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parent
 CLASSES = ["circle", "triangle", "square", "star", "hexagon"]
 
 
