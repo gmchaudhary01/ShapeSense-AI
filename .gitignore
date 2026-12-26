@@ -1,0 +1,21 @@
+# Local training and export files
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+data/
+mlruns/
+mlartifacts/
+mlflow.db*
+optuna.db*
+dist/
+*.pth
+*.pt
+*.zip
+/models/model.py
+/models/config.json
+/models/class_names.json
+/results/classification_report.csv
+/results/metrics.json
