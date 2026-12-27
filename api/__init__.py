@@ -1,0 +1,1 @@
+"""ShapeSense AI FastAPI package."""
