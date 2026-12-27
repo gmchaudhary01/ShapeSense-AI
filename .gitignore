@@ -12,10 +12,8 @@ mlflow.db*
 optuna.db*
 dist/
 *.pth
+!models/best_model.pth
 *.pt
 *.zip
-/models/model.py
-/models/config.json
-/models/class_names.json
 /results/classification_report.csv
 /results/metrics.json

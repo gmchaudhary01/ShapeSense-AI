@@ -1,0 +1,84 @@
+{
+  "classes": [
+    "circle",
+    "triangle",
+    "square",
+    "star",
+    "hexagon"
+  ],
+  "config": {
+    "model_kwargs": {
+      "hidden_size": 256,
+      "dropout": 0.4
+    },
+    "run_id": "d116c101c2d04fafad90f3a6c072ed7e",
+    "input_shape": [
+      28,
+      28
+    ],
+    "input": "float32, light strokes on black background, pixel values divided by 255"
+  },
+  "metrics": {
+    "test_loss": 0.280743401421441,
+    "test_accuracy": 0.9031111111111111,
+    "test_macro_precision": 0.905527852778401,
+    "test_macro_recall": 0.9031111111111111,
+    "test_macro_f1": 0.9021313166739742
+  },
+  "total_floats": 217733,
+  "byte_length": 870932,
+  "max_parity_diff": 2.682209014892578e-07,
+  "layout": {
+    "w1": {
+      "key": "layers.1.weight",
+      "shape": [
+        256,
+        784
+      ],
+      "offset": 0,
+      "length": 200704
+    },
+    "b1": {
+      "key": "layers.1.bias",
+      "shape": [
+        256
+      ],
+      "offset": 200704,
+      "length": 256
+    },
+    "w2": {
+      "key": "layers.4.weight",
+      "shape": [
+        64,
+        256
+      ],
+      "offset": 200960,
+      "length": 16384
+    },
+    "b2": {
+      "key": "layers.4.bias",
+      "shape": [
+        64
+      ],
+      "offset": 217344,
+      "length": 64
+    },
+    "w3": {
+      "key": "layers.6.weight",
+      "shape": [
+        5,
+        64
+      ],
+      "offset": 217408,
+      "length": 320
+    },
+    "b3": {
+      "key": "layers.6.bias",
+      "shape": [
+        5
+      ],
+      "offset": 217728,
+      "length": 5
+    }
+  }
+}

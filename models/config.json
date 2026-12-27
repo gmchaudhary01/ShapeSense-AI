@@ -1,0 +1,12 @@
+{
+  "model_kwargs": {
+    "hidden_size": 256,
+    "dropout": 0.4
+  },
+  "run_id": "d116c101c2d04fafad90f3a6c072ed7e",
+  "input_shape": [
+    28,
+    28
+  ],
+  "input": "float32, light strokes on black background, pixel values divided by 255"
+}
