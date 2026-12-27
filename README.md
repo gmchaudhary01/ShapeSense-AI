@@ -1,7 +1,7 @@
 # ShapeSense AI
 
 A PyTorch classifier for hand-drawn circles, triangles, squares, stars and hexagons.
-The project covers model training, experiment tracking and Python inference.
+The project covers model training, experiment tracking and Python inference. See it in action here: [ShapeSense AI](https://shapesense-ai.onrender.com)
 
 ## Held-out test results
 
